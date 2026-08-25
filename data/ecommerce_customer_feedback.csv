@@ -1,0 +1,15 @@
+Order_ID,Customer_Name,Category,Score,Feedback
+ORD-9901,Alice Smith,Customer Support,5,The live agent was extremely helpful and resolved my refund request within minutes!
+ORD-9902,Bob Jones,Customer Support,1,I was placed on hold for over an hour and nobody answered the call. Terrible experience.
+ORD-9903,Charlie Brown,Customer Support,4,"Quick response via email, though it took two tries to get the complete answer."
+ORD-9904,Diana Prince,Customer Support,2,The chatbot was generic and completely unhelpful for solving complex order issues.
+ORD-9905,Evan Wright,Product Quality,5,Outstanding build quality! The leather jacket fits perfectly and smells authentic.
+ORD-9906,Fiona Gallagher,Product Quality,1,The item arrived damaged and the zipper broke on the very first try. Very poor material.
+ORD-9907,George Clark,Product Quality,3,"The product is fine for the price, but the color looks slightly lighter than in the photos."
+ORD-9908,Hannah Abbott,Product Quality,5,Top notch gadget! Exceeded all my expectations in terms of battery life.
+ORD-9909,Ian Malcolm,Shipping & Delivery,5,Super fast shipping! Package arrived 2 days earlier than estimated.
+ORD-9910,Julia Roberts,Shipping & Delivery,1,Package was severely delayed by over two weeks with no tracking updates available.
+ORD-9911,Kevin Bacon,Shipping & Delivery,2,Delivery driver left the package in the rain without ringing the doorbell.
+ORD-9912,Laura Croft,Shipping & Delivery,4,Delivered intact and on time. Good packaging protection.
+ORD-9913,Michael Scott,Website Experience,4,Clean checkout flow and easy navigation across categories.
+ORD-9914,Nancy Wheeler,Website Experience,2,The website keeps crashing when I try to apply my discount coupon code at payment.

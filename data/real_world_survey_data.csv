@@ -1,0 +1,16 @@
+id,date,department,rating,response
+101,2026-02-01,Cleanliness,5,The lobby and dining area were spotless and super clean!
+102,2026-02-01,Cleanliness,4,"Very clean tables, although the floor near the entrance was slightly wet."
+103,2026-02-02,Cleanliness,1,Restrooms were untidy and needed immediate attention.
+104,2026-02-03,Cleanliness,5,Great hygiene standards observed across all facilities.
+105,2026-02-04,Cleanliness,4,"Overall clean atmosphere, neat and well arranged."
+106,2026-02-01,Food,5,The food quality was fantastic! Highly recommend the pasta.
+107,2026-02-02,Food,4,"Delicious soup and salad, very fresh ingredients."
+108,2026-02-03,Food,2,The pizza was lukewarm and arrived way too late.
+109,2026-02-04,Food,3,"Average food quality. Not bad, but certainly overpriced."
+110,2026-02-05,Food,5,Extremely tasty dessert and amazing coffee mix.
+111,2026-02-01,Service,1,Terrible service! Waited 45 minutes for a bottle of water.
+112,2026-02-02,Service,2,Staff seemed overworked and indifferent to customer complaints.
+113,2026-02-03,Service,5,Excellent staff support. Sarah helped us resolve our bill instantly.
+114,2026-02-04,Service,1,Very slow check-in process and staff was downright unhelpful.
+115,2026-02-05,Service,3,"Service was okay, nothing extraordinary to write home about."

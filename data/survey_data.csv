@@ -1,0 +1,11 @@
+id,date,department,rating,response
+1,2026-01-10,Food,5,"The food was excellent and tasty"
+2,2026-01-10,Service,2,"The service was very low"
+3,2026-01-11,Food,4,"Good food and nice atmosphere"
+4,2026-01-11,Service,1,"Very poor customer service"
+5,2026-01-12,Cleanliness,5,"The restaurant was extremely clean"
+6,2026-01-12,Food,3,"Food was okay but expensive"
+7,2026-01-13,Service,5,"Staff were very friendly and helpful"
+8,2026-01-13,Food,2,"food quality was disappointing"
+9,2026-01-14,Cleanliness,4,"Clean tables and comfortable seating"
+10,2026-01-14,Service,1,"Long waiting time and rude staff"
